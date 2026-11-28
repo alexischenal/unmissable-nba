@@ -1,78 +1,31 @@
 {
   "version": 2,
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "games": [
     {
-      "away": "DAL",
-      "home": "PHX",
-      "tipOff": "2026-11-28T02:00:00Z",
-      "note": 80,
-      "why": {
-        "big": 1
-      }
-    },
-    {
-      "away": "ATL",
-      "home": "BOS",
-      "tipOff": "2026-11-28T01:00:00Z",
-      "note": 74
-    },
-    {
-      "away": "LAL",
-      "home": "SAS",
-      "tipOff": "2026-11-28T02:30:00Z",
-      "note": 73
-    },
-    {
-      "away": "DEN",
-      "home": "UTA",
-      "tipOff": "2026-11-28T02:30:00Z",
-      "note": 72
-    },
-    {
-      "away": "NOP",
-      "home": "LAC",
-      "tipOff": "2026-11-28T02:30:00Z",
-      "note": 67
-    },
-    {
-      "away": "MIA",
-      "home": "NYK",
-      "tipOff": "2026-11-28T00:00:00Z",
-      "note": 66
-    },
-    {
-      "away": "MEM",
-      "home": "MIN",
-      "tipOff": "2026-11-28T01:30:00Z",
-      "note": 57
-    },
-    {
-      "away": "GSW",
-      "home": "POR",
-      "tipOff": "2026-11-28T02:30:00Z",
-      "note": 51
-    },
-    {
-      "away": "MIL",
-      "home": "DET",
-      "tipOff": "2026-11-28T00:30:00Z",
-      "note": 13
+      "away": "ORL",
+      "home": "WAS",
+      "tipOff": "2026-11-28T22:00:00Z"
     },
     {
       "away": "BKN",
-      "home": "TOR",
-      "tipOff": "2026-11-28T00:30:00Z",
-      "note": 12,
-      "why": {
-        "big": 1
-      }
+      "home": "CHA",
+      "tipOff": "2026-11-28T23:00:00Z"
+    },
+    {
+      "away": "IND",
+      "home": "CHI",
+      "tipOff": "2026-11-29T01:00:00Z"
+    },
+    {
+      "away": "OKC",
+      "home": "MIL",
+      "tipOff": "2026-11-29T01:00:00Z"
     },
     {
       "away": "PHI",
-      "home": "IND",
-      "tipOff": "2026-11-28T00:30:00Z",
-      "note": 0
+      "home": "HOU",
+      "tipOff": "2026-11-29T01:30:00Z"
     }
   ]
 }
