@@ -3,15 +3,19 @@
   "date": "2026-11-28",
   "games": [
     {
+      "away": "BKN",
+      "home": "CHA",
+      "tipOff": "2026-11-28T23:00:00Z",
+      "note": 62,
+      "why": {
+        "big": 1
+      }
+    },
+    {
       "away": "ORL",
       "home": "WAS",
       "tipOff": "2026-11-28T22:00:00Z",
       "note": 3
-    },
-    {
-      "away": "BKN",
-      "home": "CHA",
-      "tipOff": "2026-11-28T23:00:00Z"
     },
     {
       "away": "IND",
