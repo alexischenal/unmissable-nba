@@ -27,15 +27,16 @@
       }
     },
     {
+      "away": "PHI",
+      "home": "HOU",
+      "tipOff": "2026-11-29T01:30:00Z",
+      "note": 7
+    },
+    {
       "away": "ORL",
       "home": "WAS",
       "tipOff": "2026-11-28T22:00:00Z",
       "note": 3
-    },
-    {
-      "away": "PHI",
-      "home": "HOU",
-      "tipOff": "2026-11-29T01:30:00Z"
     }
   ]
 }
