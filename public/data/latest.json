@@ -9,14 +9,19 @@
       "note": 78
     },
     {
-      "away": "BOS",
-      "home": "SAS",
-      "tipOff": "2026-11-29T21:00:00Z"
-    },
-    {
       "away": "LAL",
       "home": "MEM",
-      "tipOff": "2026-11-29T21:00:00Z"
+      "tipOff": "2026-11-29T21:00:00Z",
+      "note": 60
+    },
+    {
+      "away": "BOS",
+      "home": "SAS",
+      "tipOff": "2026-11-29T21:00:00Z",
+      "note": 27,
+      "why": {
+        "huge": 1
+      }
     },
     {
       "away": "PHX",
