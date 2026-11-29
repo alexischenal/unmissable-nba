@@ -3,6 +3,12 @@
   "date": "2026-11-28",
   "games": [
     {
+      "away": "IND",
+      "home": "CHI",
+      "tipOff": "2026-11-29T01:00:00Z",
+      "note": 76
+    },
+    {
       "away": "OKC",
       "home": "MIL",
       "tipOff": "2026-11-29T01:00:00Z",
@@ -25,11 +31,6 @@
       "home": "WAS",
       "tipOff": "2026-11-28T22:00:00Z",
       "note": 3
-    },
-    {
-      "away": "IND",
-      "home": "CHI",
-      "tipOff": "2026-11-29T01:00:00Z"
     },
     {
       "away": "PHI",
