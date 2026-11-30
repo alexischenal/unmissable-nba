@@ -24,6 +24,12 @@
       "note": 70
     },
     {
+      "away": "ORL",
+      "home": "DET",
+      "tipOff": "2026-11-29T23:00:00Z",
+      "note": 66
+    },
+    {
       "away": "LAL",
       "home": "MEM",
       "tipOff": "2026-11-29T21:00:00Z",
@@ -47,11 +53,6 @@
     {
       "away": "NOP",
       "home": "POR",
-      "tipOff": "2026-11-29T23:00:00Z"
-    },
-    {
-      "away": "ORL",
-      "home": "DET",
       "tipOff": "2026-11-29T23:00:00Z"
     },
     {
