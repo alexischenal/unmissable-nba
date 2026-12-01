@@ -3,13 +3,14 @@
   "date": "2026-11-30",
   "games": [
     {
-      "away": "DEN",
-      "home": "DET",
-      "tipOff": "2026-12-01T00:00:00Z"
-    },
-    {
       "away": "WAS",
       "home": "CHA",
+      "tipOff": "2026-12-01T00:00:00Z",
+      "note": 55
+    },
+    {
+      "away": "DEN",
+      "home": "DET",
       "tipOff": "2026-12-01T00:00:00Z"
     },
     {
