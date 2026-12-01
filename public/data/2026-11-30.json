@@ -9,6 +9,12 @@
       "note": 70
     },
     {
+      "away": "SAS",
+      "home": "MIL",
+      "tipOff": "2026-12-01T01:00:00Z",
+      "note": 60
+    },
+    {
       "away": "LAL",
       "home": "HOU",
       "tipOff": "2026-12-01T00:30:00Z",
@@ -32,11 +38,6 @@
     {
       "away": "BOS",
       "home": "DAL",
-      "tipOff": "2026-12-01T01:00:00Z"
-    },
-    {
-      "away": "SAS",
-      "home": "MIL",
       "tipOff": "2026-12-01T01:00:00Z"
     },
     {
