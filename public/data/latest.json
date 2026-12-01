@@ -9,6 +9,15 @@
       "note": 70
     },
     {
+      "away": "NOP",
+      "home": "SAC",
+      "tipOff": "2026-12-01T03:00:00Z",
+      "note": 63,
+      "why": {
+        "big": 1
+      }
+    },
+    {
       "away": "SAS",
       "home": "MIL",
       "tipOff": "2026-12-01T01:00:00Z",
@@ -40,11 +49,6 @@
       "home": "DAL",
       "tipOff": "2026-12-01T01:00:00Z",
       "note": 7
-    },
-    {
-      "away": "NOP",
-      "home": "SAC",
-      "tipOff": "2026-12-01T03:00:00Z"
     }
   ]
 }
