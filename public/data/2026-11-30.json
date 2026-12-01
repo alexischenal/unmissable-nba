@@ -3,6 +3,12 @@
   "date": "2026-11-30",
   "games": [
     {
+      "away": "OKC",
+      "home": "BKN",
+      "tipOff": "2026-12-01T00:30:00Z",
+      "note": 70
+    },
+    {
       "away": "WAS",
       "home": "CHA",
       "tipOff": "2026-12-01T00:00:00Z",
@@ -20,11 +26,6 @@
     {
       "away": "LAL",
       "home": "HOU",
-      "tipOff": "2026-12-01T00:30:00Z"
-    },
-    {
-      "away": "OKC",
-      "home": "BKN",
       "tipOff": "2026-12-01T00:30:00Z"
     },
     {
