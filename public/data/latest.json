@@ -38,7 +38,8 @@
     {
       "away": "BOS",
       "home": "DAL",
-      "tipOff": "2026-12-01T01:00:00Z"
+      "tipOff": "2026-12-01T01:00:00Z",
+      "note": 7
     },
     {
       "away": "NOP",
