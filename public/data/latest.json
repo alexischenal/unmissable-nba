@@ -3,6 +3,12 @@
   "date": "2026-12-01",
   "games": [
     {
+      "away": "NYK",
+      "home": "CHI",
+      "tipOff": "2026-12-02T01:00:00Z",
+      "note": 76
+    },
+    {
       "away": "MEM",
       "home": "PHI",
       "tipOff": "2026-12-02T00:00:00Z",
@@ -22,11 +28,6 @@
       "home": "MIA",
       "tipOff": "2026-12-02T00:30:00Z",
       "note": 66
-    },
-    {
-      "away": "NYK",
-      "home": "CHI",
-      "tipOff": "2026-12-02T01:00:00Z"
     },
     {
       "away": "TOR",
