@@ -38,7 +38,8 @@
     {
       "away": "LAC",
       "home": "PHX",
-      "tipOff": "2026-12-02T02:00:00Z"
+      "tipOff": "2026-12-02T02:00:00Z",
+      "note": 59
     },
     {
       "away": "UTA",
