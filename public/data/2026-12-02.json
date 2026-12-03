@@ -65,7 +65,8 @@
     {
       "away": "SAC",
       "home": "PHX",
-      "tipOff": "2026-12-03T02:00:00Z"
+      "tipOff": "2026-12-03T02:00:00Z",
+      "note": 3
     },
     {
       "away": "MIN",
