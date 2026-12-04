@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "date": "2026-12-03",
+  "games": [
+    {
+      "away": "WAS",
+      "home": "MIA",
+      "tipOff": "2026-12-04T00:30:00Z"
+    },
+    {
+      "away": "CLE",
+      "home": "CHI",
+      "tipOff": "2026-12-04T01:00:00Z"
+    },
+    {
+      "away": "UTA",
+      "home": "POR",
+      "tipOff": "2026-12-04T03:00:00Z"
+    }
+  ]
+}
