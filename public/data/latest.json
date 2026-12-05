@@ -3,15 +3,19 @@
   "date": "2026-12-04",
   "games": [
     {
+      "away": "SAS",
+      "home": "DAL",
+      "tipOff": "2026-12-05T02:30:00Z",
+      "note": 80,
+      "why": {
+        "big": 3
+      }
+    },
+    {
       "away": "PHI",
       "home": "ATL",
       "tipOff": "2026-12-05T00:00:00Z",
       "note": 65
-    },
-    {
-      "away": "SAS",
-      "home": "DAL",
-      "tipOff": "2026-12-05T02:30:00Z"
     }
   ]
 }
