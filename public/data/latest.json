@@ -5,7 +5,11 @@
     {
       "away": "PHX",
       "home": "HOU",
-      "tipOff": "2026-12-06T20:30:00Z"
+      "tipOff": "2026-12-06T20:30:00Z",
+      "note": 16,
+      "why": {
+        "big": 1
+      }
     },
     {
       "away": "MIL",
