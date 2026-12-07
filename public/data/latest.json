@@ -12,6 +12,12 @@
       }
     },
     {
+      "away": "LAL",
+      "home": "OKC",
+      "tipOff": "2026-12-07T00:00:00Z",
+      "note": 75
+    },
+    {
       "away": "PHX",
       "home": "HOU",
       "tipOff": "2026-12-06T20:30:00Z",
@@ -38,11 +44,6 @@
     {
       "away": "LAC",
       "home": "MIN",
-      "tipOff": "2026-12-07T00:00:00Z"
-    },
-    {
-      "away": "LAL",
-      "home": "OKC",
       "tipOff": "2026-12-07T00:00:00Z"
     },
     {
