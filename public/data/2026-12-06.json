@@ -18,6 +18,12 @@
       "note": 75
     },
     {
+      "away": "LAC",
+      "home": "MIN",
+      "tipOff": "2026-12-07T00:00:00Z",
+      "note": 72
+    },
+    {
       "away": "PHX",
       "home": "HOU",
       "tipOff": "2026-12-06T20:30:00Z",
@@ -40,11 +46,6 @@
       "home": "UTA",
       "tipOff": "2026-12-06T22:00:00Z",
       "note": 10
-    },
-    {
-      "away": "LAC",
-      "home": "MIN",
-      "tipOff": "2026-12-07T00:00:00Z"
     },
     {
       "away": "SAC",
