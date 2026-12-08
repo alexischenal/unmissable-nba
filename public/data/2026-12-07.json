@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "date": "2026-12-07",
+  "games": [
+    {
+      "away": "MIA",
+      "home": "IND",
+      "tipOff": "2026-12-08T00:00:00Z"
+    },
+    {
+      "away": "CHA",
+      "home": "TOR",
+      "tipOff": "2026-12-08T00:30:00Z"
+    },
+    {
+      "away": "BKN",
+      "home": "CHI",
+      "tipOff": "2026-12-08T01:00:00Z"
+    },
+    {
+      "away": "GSW",
+      "home": "NOP",
+      "tipOff": "2026-12-08T01:00:00Z"
+    }
+  ]
+}
