@@ -1,36 +1,16 @@
 {
   "version": 2,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "games": [
     {
-      "away": "CHA",
-      "home": "TOR",
-      "tipOff": "2026-12-08T00:30:00Z",
-      "note": 88,
-      "why": {
-        "huge": 1
-      }
+      "away": "BOS",
+      "home": "ATL",
+      "tipOff": "2026-12-09T00:00:00Z"
     },
     {
-      "away": "GSW",
-      "home": "NOP",
-      "tipOff": "2026-12-08T01:00:00Z",
-      "note": 87,
-      "why": {
-        "big": 1
-      }
-    },
-    {
-      "away": "MIA",
-      "home": "IND",
-      "tipOff": "2026-12-08T00:00:00Z",
-      "note": 13
-    },
-    {
-      "away": "BKN",
-      "home": "CHI",
-      "tipOff": "2026-12-08T01:00:00Z",
-      "note": 2
+      "away": "SAS",
+      "home": "MEM",
+      "tipOff": "2026-12-09T02:30:00Z"
     }
   ]
 }
