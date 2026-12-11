@@ -3,6 +3,12 @@
   "date": "2026-12-10",
   "games": [
     {
+      "away": "UTA",
+      "home": "LAL",
+      "tipOff": "2026-12-11T03:00:00Z",
+      "note": 78
+    },
+    {
       "away": "IND",
       "home": "WAS",
       "tipOff": "2026-12-11T00:00:00Z",
@@ -73,11 +79,6 @@
       "home": "PHI",
       "tipOff": "2026-12-11T00:00:00Z",
       "note": 2
-    },
-    {
-      "away": "UTA",
-      "home": "LAL",
-      "tipOff": "2026-12-11T03:00:00Z"
     },
     {
       "away": "HOU",
