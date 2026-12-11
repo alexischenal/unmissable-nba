@@ -30,6 +30,12 @@
       "note": 71
     },
     {
+      "away": "TOR",
+      "home": "MIL",
+      "tipOff": "2026-12-11T01:00:00Z",
+      "note": 60
+    },
+    {
       "away": "CLE",
       "home": "MIA",
       "tipOff": "2026-12-11T00:30:00Z",
@@ -44,11 +50,6 @@
     {
       "away": "POR",
       "home": "DAL",
-      "tipOff": "2026-12-11T01:00:00Z"
-    },
-    {
-      "away": "TOR",
-      "home": "MIL",
       "tipOff": "2026-12-11T01:00:00Z"
     },
     {
