@@ -3,13 +3,14 @@
   "date": "2026-12-10",
   "games": [
     {
-      "away": "CHI",
-      "home": "ORL",
-      "tipOff": "2026-12-11T00:00:00Z"
-    },
-    {
       "away": "DET",
       "home": "PHI",
+      "tipOff": "2026-12-11T00:00:00Z",
+      "note": 2
+    },
+    {
+      "away": "CHI",
+      "home": "ORL",
       "tipOff": "2026-12-11T00:00:00Z"
     },
     {
