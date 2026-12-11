@@ -18,6 +18,12 @@
       }
     },
     {
+      "away": "NOP",
+      "home": "BKN",
+      "tipOff": "2026-12-11T00:30:00Z",
+      "note": 73
+    },
+    {
       "away": "CHI",
       "home": "ORL",
       "tipOff": "2026-12-11T00:00:00Z",
@@ -34,11 +40,6 @@
       "home": "PHI",
       "tipOff": "2026-12-11T00:00:00Z",
       "note": 2
-    },
-    {
-      "away": "NOP",
-      "home": "BKN",
-      "tipOff": "2026-12-11T00:30:00Z"
     },
     {
       "away": "POR",
