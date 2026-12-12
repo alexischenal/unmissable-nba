@@ -1,11 +1,46 @@
 {
   "version": 2,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "games": [
     {
-      "away": "SAS",
-      "home": "BOS",
-      "tipOff": "2026-12-12T01:00:00Z"
+      "away": "MIL",
+      "home": "MEM",
+      "tipOff": "2026-12-12T22:00:00Z"
+    },
+    {
+      "away": "CHA",
+      "home": "WAS",
+      "tipOff": "2026-12-13T00:00:00Z"
+    },
+    {
+      "away": "ORL",
+      "home": "PHI",
+      "tipOff": "2026-12-13T00:30:00Z"
+    },
+    {
+      "away": "GSW",
+      "home": "CLE",
+      "tipOff": "2026-12-13T01:00:00Z"
+    },
+    {
+      "away": "NYK",
+      "home": "MIA",
+      "tipOff": "2026-12-13T01:30:00Z"
+    },
+    {
+      "away": "MIN",
+      "home": "PHX",
+      "tipOff": "2026-12-13T02:00:00Z"
+    },
+    {
+      "away": "DEN",
+      "home": "UTA",
+      "tipOff": "2026-12-13T02:30:00Z"
+    },
+    {
+      "away": "ATL",
+      "home": "POR",
+      "tipOff": "2026-12-13T03:00:00Z"
     }
   ]
 }
