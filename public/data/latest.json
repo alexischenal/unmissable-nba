@@ -21,6 +21,12 @@
       "note": 60
     },
     {
+      "away": "DEN",
+      "home": "UTA",
+      "tipOff": "2026-12-13T02:30:00Z",
+      "note": 8
+    },
+    {
       "away": "MIL",
       "home": "MEM",
       "tipOff": "2026-12-12T22:00:00Z",
@@ -37,11 +43,6 @@
       "home": "PHI",
       "tipOff": "2026-12-13T00:30:00Z",
       "note": 2
-    },
-    {
-      "away": "DEN",
-      "home": "UTA",
-      "tipOff": "2026-12-13T02:30:00Z"
     },
     {
       "away": "ATL",
