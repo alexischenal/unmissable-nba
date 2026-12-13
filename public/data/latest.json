@@ -27,15 +27,16 @@
       "note": 6
     },
     {
+      "away": "MIN",
+      "home": "PHX",
+      "tipOff": "2026-12-13T02:00:00Z",
+      "note": 6
+    },
+    {
       "away": "ORL",
       "home": "PHI",
       "tipOff": "2026-12-13T00:30:00Z",
       "note": 2
-    },
-    {
-      "away": "MIN",
-      "home": "PHX",
-      "tipOff": "2026-12-13T02:00:00Z"
     },
     {
       "away": "DEN",
