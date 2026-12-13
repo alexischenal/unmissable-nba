@@ -15,6 +15,12 @@
       "note": 67
     },
     {
+      "away": "ATL",
+      "home": "POR",
+      "tipOff": "2026-12-13T03:00:00Z",
+      "note": 64
+    },
+    {
       "away": "NYK",
       "home": "MIA",
       "tipOff": "2026-12-13T01:30:00Z",
@@ -43,11 +49,6 @@
       "home": "PHI",
       "tipOff": "2026-12-13T00:30:00Z",
       "note": 2
-    },
-    {
-      "away": "ATL",
-      "home": "POR",
-      "tipOff": "2026-12-13T03:00:00Z"
     }
   ]
 }
