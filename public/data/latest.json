@@ -9,6 +9,12 @@
       "note": 80
     },
     {
+      "away": "GSW",
+      "home": "CLE",
+      "tipOff": "2026-12-13T01:00:00Z",
+      "note": 67
+    },
+    {
       "away": "MIL",
       "home": "MEM",
       "tipOff": "2026-12-12T22:00:00Z",
@@ -19,11 +25,6 @@
       "home": "PHI",
       "tipOff": "2026-12-13T00:30:00Z",
       "note": 2
-    },
-    {
-      "away": "GSW",
-      "home": "CLE",
-      "tipOff": "2026-12-13T01:00:00Z"
     },
     {
       "away": "NYK",
