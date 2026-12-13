@@ -5,7 +5,8 @@
     {
       "away": "MIL",
       "home": "MEM",
-      "tipOff": "2026-12-12T22:00:00Z"
+      "tipOff": "2026-12-12T22:00:00Z",
+      "note": 6
     },
     {
       "away": "CHA",
