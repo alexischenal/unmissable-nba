@@ -3,15 +3,16 @@
   "date": "2026-12-13",
   "games": [
     {
+      "away": "TOR",
+      "home": "OKC",
+      "tipOff": "2026-12-13T20:30:00Z",
+      "note": 69
+    },
+    {
       "away": "BOS",
       "home": "BKN",
       "tipOff": "2026-12-13T20:00:00Z",
       "note": 61
-    },
-    {
-      "away": "TOR",
-      "home": "OKC",
-      "tipOff": "2026-12-13T20:30:00Z"
     },
     {
       "away": "DET",
