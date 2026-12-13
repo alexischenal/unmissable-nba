@@ -178,6 +178,7 @@ export function App() {
 
       {/* On every page, the text pages included (the current one is marked) */}
       <footer className="footer">
+        <a className="footer__link" href={NEXT_URL} aria-current={PAGE === 'next' ? 'page' : undefined}>Next night</a>
         <a className="footer__link" href={ABOUT_URL} aria-current={PAGE === 'about' ? 'page' : undefined}>How it works</a>
         <a className="footer__link" href={LEGAL_URL} aria-current={PAGE === 'legal' ? 'page' : undefined}>Legal notice</a>
       </footer>
