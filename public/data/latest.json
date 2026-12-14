@@ -17,7 +17,11 @@
     {
       "away": "DET",
       "home": "IND",
-      "tipOff": "2026-12-13T22:00:00Z"
+      "tipOff": "2026-12-13T22:00:00Z",
+      "note": 61,
+      "why": {
+        "big": 1
+      }
     },
     {
       "away": "HOU",
