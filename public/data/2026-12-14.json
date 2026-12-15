@@ -3,6 +3,15 @@
   "date": "2026-12-14",
   "games": [
     {
+      "away": "MIA",
+      "home": "CHI",
+      "tipOff": "2026-12-15T01:00:00Z",
+      "note": 77,
+      "why": {
+        "big": 1
+      }
+    },
+    {
       "away": "BKN",
       "home": "DET",
       "tipOff": "2026-12-15T00:00:00Z",
@@ -41,11 +50,6 @@
     {
       "away": "GSW",
       "home": "MEM",
-      "tipOff": "2026-12-15T01:00:00Z"
-    },
-    {
-      "away": "MIA",
-      "home": "CHI",
       "tipOff": "2026-12-15T01:00:00Z"
     },
     {
