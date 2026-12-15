@@ -15,6 +15,15 @@
       "note": 57
     },
     {
+      "away": "MIL",
+      "home": "DAL",
+      "tipOff": "2026-12-15T01:00:00Z",
+      "note": 14,
+      "why": {
+        "big": 1
+      }
+    },
+    {
       "away": "WAS",
       "home": "BOS",
       "tipOff": "2026-12-15T00:30:00Z",
@@ -37,11 +46,6 @@
     {
       "away": "MIA",
       "home": "CHI",
-      "tipOff": "2026-12-15T01:00:00Z"
-    },
-    {
-      "away": "MIL",
-      "home": "DAL",
       "tipOff": "2026-12-15T01:00:00Z"
     },
     {
