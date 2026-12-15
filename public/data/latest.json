@@ -43,6 +43,12 @@
       "note": 65
     },
     {
+      "away": "NOP",
+      "home": "LAL",
+      "tipOff": "2026-12-15T03:00:00Z",
+      "note": 60
+    },
+    {
       "away": "TOR",
       "home": "CHA",
       "tipOff": "2026-12-15T00:00:00Z",
@@ -77,11 +83,6 @@
       "home": "PHX",
       "tipOff": "2026-12-15T02:00:00Z",
       "note": 7
-    },
-    {
-      "away": "NOP",
-      "home": "LAL",
-      "tipOff": "2026-12-15T03:00:00Z"
     }
   ]
 }
