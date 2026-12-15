@@ -18,6 +18,16 @@
       "note": 76
     },
     {
+      "away": "GSW",
+      "home": "MEM",
+      "tipOff": "2026-12-15T01:00:00Z",
+      "note": 76,
+      "why": {
+        "huge": 1,
+        "big": 1
+      }
+    },
+    {
       "away": "TOR",
       "home": "CHA",
       "tipOff": "2026-12-15T00:00:00Z",
@@ -46,11 +56,6 @@
       "home": "ORL",
       "tipOff": "2026-12-15T00:00:00Z",
       "note": 7
-    },
-    {
-      "away": "GSW",
-      "home": "MEM",
-      "tipOff": "2026-12-15T01:00:00Z"
     },
     {
       "away": "NYK",
