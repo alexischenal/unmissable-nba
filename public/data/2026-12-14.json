@@ -3,13 +3,14 @@
   "date": "2026-12-14",
   "games": [
     {
-      "away": "BKN",
-      "home": "DET",
-      "tipOff": "2026-12-15T00:00:00Z"
-    },
-    {
       "away": "PHI",
       "home": "ORL",
+      "tipOff": "2026-12-15T00:00:00Z",
+      "note": 7
+    },
+    {
+      "away": "BKN",
+      "home": "DET",
       "tipOff": "2026-12-15T00:00:00Z"
     },
     {
