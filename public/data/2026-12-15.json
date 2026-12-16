@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "date": "2026-12-15",
+  "games": [
+    {
+      "away": "SAS",
+      "home": "CLE",
+      "tipOff": "2026-12-16T01:00:00Z"
+    },
+    {
+      "away": "DEN",
+      "home": "POR",
+      "tipOff": "2026-12-16T04:00:00Z"
+    }
+  ]
+}
