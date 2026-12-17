@@ -83,7 +83,8 @@
     {
       "away": "MIL",
       "home": "HOU",
-      "tipOff": "2026-12-17T01:30:00Z"
+      "tipOff": "2026-12-17T01:30:00Z",
+      "note": 3
     },
     {
       "away": "LAL",
