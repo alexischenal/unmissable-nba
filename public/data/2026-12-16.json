@@ -3,6 +3,21 @@
   "date": "2026-12-16",
   "games": [
     {
+      "away": "PHX",
+      "home": "DET",
+      "tipOff": "2026-12-17T00:00:00Z",
+      "note": 9,
+      "why": {
+        "big": 1
+      }
+    },
+    {
+      "away": "GSW",
+      "home": "IND",
+      "tipOff": "2026-12-17T00:00:00Z",
+      "note": 6
+    },
+    {
       "away": "LAC",
       "home": "CHA",
       "tipOff": "2026-12-17T00:00:00Z",
@@ -11,16 +26,6 @@
     {
       "away": "CLE",
       "home": "ORL",
-      "tipOff": "2026-12-17T00:00:00Z"
-    },
-    {
-      "away": "GSW",
-      "home": "IND",
-      "tipOff": "2026-12-17T00:00:00Z"
-    },
-    {
-      "away": "PHX",
-      "home": "DET",
       "tipOff": "2026-12-17T00:00:00Z"
     },
     {
