@@ -12,6 +12,15 @@
       }
     },
     {
+      "away": "SAS",
+      "home": "TOR",
+      "tipOff": "2026-12-17T00:30:00Z",
+      "note": 12,
+      "why": {
+        "big": 1
+      }
+    },
+    {
       "away": "PHX",
       "home": "DET",
       "tipOff": "2026-12-17T00:00:00Z",
@@ -41,11 +50,6 @@
     {
       "away": "DAL",
       "home": "BKN",
-      "tipOff": "2026-12-17T00:30:00Z"
-    },
-    {
-      "away": "SAS",
-      "home": "TOR",
       "tipOff": "2026-12-17T00:30:00Z"
     },
     {
