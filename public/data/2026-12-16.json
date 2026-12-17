@@ -12,6 +12,15 @@
       }
     },
     {
+      "away": "DAL",
+      "home": "BKN",
+      "tipOff": "2026-12-17T00:30:00Z",
+      "note": 75,
+      "why": {
+        "huge": 1
+      }
+    },
+    {
       "away": "SAS",
       "home": "TOR",
       "tipOff": "2026-12-17T00:30:00Z",
@@ -46,11 +55,6 @@
       "home": "CHA",
       "tipOff": "2026-12-17T00:00:00Z",
       "note": 5
-    },
-    {
-      "away": "DAL",
-      "home": "BKN",
-      "tipOff": "2026-12-17T00:30:00Z"
     },
     {
       "away": "MIA",
