@@ -3,6 +3,15 @@
   "date": "2026-12-16",
   "games": [
     {
+      "away": "WAS",
+      "home": "BOS",
+      "tipOff": "2026-12-17T00:00:00Z",
+      "note": 78,
+      "why": {
+        "big": 1
+      }
+    },
+    {
       "away": "PHX",
       "home": "DET",
       "tipOff": "2026-12-17T00:00:00Z",
@@ -28,11 +37,6 @@
       "home": "CHA",
       "tipOff": "2026-12-17T00:00:00Z",
       "note": 5
-    },
-    {
-      "away": "WAS",
-      "home": "BOS",
-      "tipOff": "2026-12-17T00:00:00Z"
     },
     {
       "away": "DAL",
