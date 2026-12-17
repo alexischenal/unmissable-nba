@@ -21,6 +21,12 @@
       }
     },
     {
+      "away": "NYK",
+      "home": "NOP",
+      "tipOff": "2026-12-17T01:00:00Z",
+      "note": 73
+    },
+    {
       "away": "MIA",
       "home": "MEM",
       "tipOff": "2026-12-17T01:00:00Z",
@@ -73,11 +79,6 @@
       "home": "CHI",
       "tipOff": "2026-12-17T01:00:00Z",
       "note": 5
-    },
-    {
-      "away": "NYK",
-      "home": "NOP",
-      "tipOff": "2026-12-17T01:00:00Z"
     },
     {
       "away": "MIL",
