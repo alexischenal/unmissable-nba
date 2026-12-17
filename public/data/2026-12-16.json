@@ -39,6 +39,12 @@
       }
     },
     {
+      "away": "SAC",
+      "home": "OKC",
+      "tipOff": "2026-12-17T01:00:00Z",
+      "note": 8
+    },
+    {
       "away": "GSW",
       "home": "IND",
       "tipOff": "2026-12-17T00:00:00Z",
@@ -64,11 +70,6 @@
     {
       "away": "NYK",
       "home": "NOP",
-      "tipOff": "2026-12-17T01:00:00Z"
-    },
-    {
-      "away": "SAC",
-      "home": "OKC",
       "tipOff": "2026-12-17T01:00:00Z"
     },
     {
