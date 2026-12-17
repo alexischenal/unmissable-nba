@@ -3,6 +3,12 @@
   "date": "2026-12-16",
   "games": [
     {
+      "away": "LAC",
+      "home": "CHA",
+      "tipOff": "2026-12-17T00:00:00Z",
+      "note": 5
+    },
+    {
       "away": "CLE",
       "home": "ORL",
       "tipOff": "2026-12-17T00:00:00Z"
@@ -10,11 +16,6 @@
     {
       "away": "GSW",
       "home": "IND",
-      "tipOff": "2026-12-17T00:00:00Z"
-    },
-    {
-      "away": "LAC",
-      "home": "CHA",
       "tipOff": "2026-12-17T00:00:00Z"
     },
     {
