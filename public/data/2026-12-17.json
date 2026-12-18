@@ -9,15 +9,16 @@
       "note": 71
     },
     {
+      "away": "ATL",
+      "home": "DEN",
+      "tipOff": "2026-12-18T02:00:00Z",
+      "note": 67
+    },
+    {
       "away": "POR",
       "home": "IND",
       "tipOff": "2026-12-18T00:00:00Z",
       "note": 50
-    },
-    {
-      "away": "ATL",
-      "home": "DEN",
-      "tipOff": "2026-12-18T02:00:00Z"
     }
   ]
 }
