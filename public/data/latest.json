@@ -1,99 +1,21 @@
 {
   "version": 2,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "games": [
     {
-      "away": "WAS",
-      "home": "BOS",
-      "tipOff": "2026-12-17T00:00:00Z",
-      "note": 78,
-      "why": {
-        "big": 1
-      }
-    },
-    {
-      "away": "LAL",
-      "home": "MIN",
-      "tipOff": "2026-12-17T02:30:00Z",
-      "note": 76,
-      "why": {
-        "big": 1
-      }
-    },
-    {
       "away": "DAL",
-      "home": "BKN",
-      "tipOff": "2026-12-17T00:30:00Z",
-      "note": 75,
-      "why": {
-        "huge": 1
-      }
+      "home": "PHI",
+      "tipOff": "2026-12-18T00:00:00Z"
     },
     {
-      "away": "NYK",
-      "home": "NOP",
-      "tipOff": "2026-12-17T01:00:00Z",
-      "note": 73
-    },
-    {
-      "away": "MIA",
-      "home": "MEM",
-      "tipOff": "2026-12-17T01:00:00Z",
-      "note": 69
-    },
-    {
-      "away": "SAS",
-      "home": "TOR",
-      "tipOff": "2026-12-17T00:30:00Z",
-      "note": 12,
-      "why": {
-        "big": 1
-      }
-    },
-    {
-      "away": "PHX",
-      "home": "DET",
-      "tipOff": "2026-12-17T00:00:00Z",
-      "note": 9,
-      "why": {
-        "big": 1
-      }
-    },
-    {
-      "away": "SAC",
-      "home": "OKC",
-      "tipOff": "2026-12-17T01:00:00Z",
-      "note": 8
-    },
-    {
-      "away": "GSW",
+      "away": "POR",
       "home": "IND",
-      "tipOff": "2026-12-17T00:00:00Z",
-      "note": 6
+      "tipOff": "2026-12-18T00:00:00Z"
     },
     {
-      "away": "CLE",
-      "home": "ORL",
-      "tipOff": "2026-12-17T00:00:00Z",
-      "note": 6
-    },
-    {
-      "away": "LAC",
-      "home": "CHA",
-      "tipOff": "2026-12-17T00:00:00Z",
-      "note": 5
-    },
-    {
-      "away": "UTA",
-      "home": "CHI",
-      "tipOff": "2026-12-17T01:00:00Z",
-      "note": 5
-    },
-    {
-      "away": "MIL",
-      "home": "HOU",
-      "tipOff": "2026-12-17T01:30:00Z",
-      "note": 3
+      "away": "ATL",
+      "home": "DEN",
+      "tipOff": "2026-12-18T02:00:00Z"
     }
   ]
 }
