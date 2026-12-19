@@ -9,13 +9,14 @@
       "note": 65
     },
     {
-      "away": "GSW",
-      "home": "TOR",
-      "tipOff": "2026-12-19T00:00:00Z"
-    },
-    {
       "away": "NYK",
       "home": "WAS",
+      "tipOff": "2026-12-19T00:00:00Z",
+      "note": 56
+    },
+    {
+      "away": "GSW",
+      "home": "TOR",
       "tipOff": "2026-12-19T00:00:00Z"
     },
     {
