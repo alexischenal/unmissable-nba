@@ -3,6 +3,12 @@
   "date": "2026-12-18",
   "games": [
     {
+      "away": "GSW",
+      "home": "TOR",
+      "tipOff": "2026-12-19T00:00:00Z",
+      "note": 74
+    },
+    {
       "away": "OKC",
       "home": "CHA",
       "tipOff": "2026-12-19T00:00:00Z",
@@ -15,9 +21,13 @@
       "note": 56
     },
     {
-      "away": "GSW",
-      "home": "TOR",
-      "tipOff": "2026-12-19T00:00:00Z"
+      "away": "UTA",
+      "home": "BOS",
+      "tipOff": "2026-12-19T00:30:00Z",
+      "note": 18,
+      "why": {
+        "big": 1
+      }
     },
     {
       "away": "CLE",
@@ -27,11 +37,6 @@
     {
       "away": "ORL",
       "home": "BKN",
-      "tipOff": "2026-12-19T00:30:00Z"
-    },
-    {
-      "away": "UTA",
-      "home": "BOS",
       "tipOff": "2026-12-19T00:30:00Z"
     },
     {
