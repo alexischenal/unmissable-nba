@@ -21,6 +21,12 @@
       }
     },
     {
+      "away": "CHI",
+      "home": "SAS",
+      "tipOff": "2026-12-19T01:00:00Z",
+      "note": 75
+    },
+    {
       "away": "GSW",
       "home": "TOR",
       "tipOff": "2026-12-19T00:00:00Z",
@@ -54,6 +60,12 @@
       }
     },
     {
+      "away": "LAC",
+      "home": "MIA",
+      "tipOff": "2026-12-19T01:00:00Z",
+      "note": 11
+    },
+    {
       "away": "CLE",
       "home": "DET",
       "tipOff": "2026-12-19T00:30:00Z",
@@ -70,16 +82,6 @@
       "home": "MEM",
       "tipOff": "2026-12-19T01:00:00Z",
       "note": 4
-    },
-    {
-      "away": "CHI",
-      "home": "SAS",
-      "tipOff": "2026-12-19T01:00:00Z"
-    },
-    {
-      "away": "LAC",
-      "home": "MIA",
-      "tipOff": "2026-12-19T01:00:00Z"
     }
   ]
 }
