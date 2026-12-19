@@ -12,6 +12,15 @@
       }
     },
     {
+      "away": "LAL",
+      "home": "MIN",
+      "tipOff": "2026-12-19T01:00:00Z",
+      "note": 78,
+      "why": {
+        "big": 2
+      }
+    },
+    {
       "away": "GSW",
       "home": "TOR",
       "tipOff": "2026-12-19T00:00:00Z",
@@ -22,6 +31,12 @@
       "home": "CHA",
       "tipOff": "2026-12-19T00:00:00Z",
       "note": 65
+    },
+    {
+      "away": "SAC",
+      "home": "NOP",
+      "tipOff": "2026-12-19T01:00:00Z",
+      "note": 61
     },
     {
       "away": "NYK",
@@ -45,6 +60,12 @@
       "note": 7
     },
     {
+      "away": "PHX",
+      "home": "MIL",
+      "tipOff": "2026-12-19T01:00:00Z",
+      "note": 6
+    },
+    {
       "away": "HOU",
       "home": "MEM",
       "tipOff": "2026-12-19T01:00:00Z",
@@ -58,21 +79,6 @@
     {
       "away": "LAC",
       "home": "MIA",
-      "tipOff": "2026-12-19T01:00:00Z"
-    },
-    {
-      "away": "LAL",
-      "home": "MIN",
-      "tipOff": "2026-12-19T01:00:00Z"
-    },
-    {
-      "away": "PHX",
-      "home": "MIL",
-      "tipOff": "2026-12-19T01:00:00Z"
-    },
-    {
-      "away": "SAC",
-      "home": "NOP",
       "tipOff": "2026-12-19T01:00:00Z"
     }
   ]
