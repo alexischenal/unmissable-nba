@@ -3,15 +3,16 @@
   "date": "2026-12-20",
   "games": [
     {
+      "away": "HOU",
+      "home": "TOR",
+      "tipOff": "2026-12-20T20:30:00Z",
+      "note": 80
+    },
+    {
       "away": "WAS",
       "home": "BKN",
       "tipOff": "2026-12-20T20:00:00Z",
       "note": 67
-    },
-    {
-      "away": "HOU",
-      "home": "TOR",
-      "tipOff": "2026-12-20T20:30:00Z"
     },
     {
       "away": "PHX",
