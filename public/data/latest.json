@@ -23,7 +23,11 @@
     {
       "away": "SAC",
       "home": "MIA",
-      "tipOff": "2026-12-20T23:00:00Z"
+      "tipOff": "2026-12-20T23:00:00Z",
+      "note": 16,
+      "why": {
+        "huge": 1
+      }
     },
     {
       "away": "UTA",
