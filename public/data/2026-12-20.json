@@ -9,6 +9,12 @@
       "note": 80
     },
     {
+      "away": "DET",
+      "home": "BOS",
+      "tipOff": "2026-12-21T01:00:00Z",
+      "note": 78
+    },
+    {
       "away": "UTA",
       "home": "CLE",
       "tipOff": "2026-12-20T23:00:00Z",
@@ -52,11 +58,6 @@
       "home": "NOP",
       "tipOff": "2026-12-21T00:00:00Z",
       "note": 4
-    },
-    {
-      "away": "DET",
-      "home": "BOS",
-      "tipOff": "2026-12-21T01:00:00Z"
     },
     {
       "away": "IND",
