@@ -9,6 +9,12 @@
       "note": 80
     },
     {
+      "away": "UTA",
+      "home": "CLE",
+      "tipOff": "2026-12-20T23:00:00Z",
+      "note": 75
+    },
+    {
       "away": "WAS",
       "home": "BKN",
       "tipOff": "2026-12-20T20:00:00Z",
@@ -28,11 +34,6 @@
       "why": {
         "huge": 1
       }
-    },
-    {
-      "away": "UTA",
-      "home": "CLE",
-      "tipOff": "2026-12-20T23:00:00Z"
     },
     {
       "away": "OKC",
