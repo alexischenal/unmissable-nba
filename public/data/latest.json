@@ -24,13 +24,14 @@
       "note": 6
     },
     {
-      "away": "CHI",
-      "home": "MIA",
-      "tipOff": "2026-12-22T00:30:00Z"
-    },
-    {
       "away": "POR",
       "home": "BKN",
+      "tipOff": "2026-12-22T00:30:00Z",
+      "note": 2
+    },
+    {
+      "away": "CHI",
+      "home": "MIA",
       "tipOff": "2026-12-22T00:30:00Z"
     },
     {
