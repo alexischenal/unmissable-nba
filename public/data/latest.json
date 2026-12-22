@@ -21,6 +21,12 @@
       }
     },
     {
+      "away": "IND",
+      "home": "LAL",
+      "tipOff": "2026-12-22T03:00:00Z",
+      "note": 72
+    },
+    {
       "away": "PHI",
       "home": "CHA",
       "tipOff": "2026-12-22T00:00:00Z",
@@ -58,11 +64,6 @@
       "home": "BKN",
       "tipOff": "2026-12-22T00:30:00Z",
       "note": 2
-    },
-    {
-      "away": "IND",
-      "home": "LAL",
-      "tipOff": "2026-12-22T03:00:00Z"
     },
     {
       "away": "DEN",
