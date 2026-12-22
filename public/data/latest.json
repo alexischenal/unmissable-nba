@@ -3,19 +3,25 @@
   "date": "2026-12-21",
   "games": [
     {
-      "away": "NYK",
-      "home": "CLE",
-      "tipOff": "2026-12-22T00:00:00Z"
-    },
-    {
       "away": "PHI",
       "home": "CHA",
-      "tipOff": "2026-12-22T00:00:00Z"
+      "tipOff": "2026-12-22T00:00:00Z",
+      "note": 57
+    },
+    {
+      "away": "NYK",
+      "home": "CLE",
+      "tipOff": "2026-12-22T00:00:00Z",
+      "note": 54,
+      "why": {
+        "big": 1
+      }
     },
     {
       "away": "SAC",
       "home": "ORL",
-      "tipOff": "2026-12-22T00:00:00Z"
+      "tipOff": "2026-12-22T00:00:00Z",
+      "note": 6
     },
     {
       "away": "CHI",
