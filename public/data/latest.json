@@ -1,69 +1,56 @@
 {
   "version": 2,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "games": [
     {
-      "away": "HOU",
-      "home": "TOR",
-      "tipOff": "2026-12-20T20:30:00Z",
-      "note": 80
-    },
-    {
-      "away": "DET",
-      "home": "BOS",
-      "tipOff": "2026-12-21T01:00:00Z",
-      "note": 78
-    },
-    {
-      "away": "UTA",
+      "away": "NYK",
       "home": "CLE",
-      "tipOff": "2026-12-20T23:00:00Z",
-      "note": 75
+      "tipOff": "2026-12-22T00:00:00Z"
     },
     {
-      "away": "WAS",
-      "home": "BKN",
-      "tipOff": "2026-12-20T20:00:00Z",
-      "note": 67
-    },
-    {
-      "away": "IND",
-      "home": "LAC",
-      "tipOff": "2026-12-21T03:00:00Z",
-      "note": 65
-    },
-    {
-      "away": "OKC",
-      "home": "ATL",
-      "tipOff": "2026-12-21T00:00:00Z",
-      "note": 61
-    },
-    {
-      "away": "PHX",
-      "home": "MEM",
-      "tipOff": "2026-12-20T21:00:00Z",
-      "note": 60
-    },
-    {
-      "away": "GSW",
-      "home": "MIL",
-      "tipOff": "2026-12-21T01:00:00Z",
-      "note": 58
+      "away": "PHI",
+      "home": "CHA",
+      "tipOff": "2026-12-22T00:00:00Z"
     },
     {
       "away": "SAC",
-      "home": "MIA",
-      "tipOff": "2026-12-20T23:00:00Z",
-      "note": 16,
-      "why": {
-        "huge": 1
-      }
+      "home": "ORL",
+      "tipOff": "2026-12-22T00:00:00Z"
     },
     {
-      "away": "SAS",
+      "away": "CHI",
+      "home": "MIA",
+      "tipOff": "2026-12-22T00:30:00Z"
+    },
+    {
+      "away": "POR",
+      "home": "BKN",
+      "tipOff": "2026-12-22T00:30:00Z"
+    },
+    {
+      "away": "MEM",
       "home": "NOP",
-      "tipOff": "2026-12-21T00:00:00Z",
-      "note": 4
+      "tipOff": "2026-12-22T01:00:00Z"
+    },
+    {
+      "away": "MIL",
+      "home": "SAS",
+      "tipOff": "2026-12-22T01:00:00Z"
+    },
+    {
+      "away": "PHX",
+      "home": "MIN",
+      "tipOff": "2026-12-22T01:00:00Z"
+    },
+    {
+      "away": "IND",
+      "home": "LAL",
+      "tipOff": "2026-12-22T03:00:00Z"
+    },
+    {
+      "away": "DEN",
+      "home": "LAC",
+      "tipOff": "2026-12-22T03:30:00Z"
     }
   ]
 }
