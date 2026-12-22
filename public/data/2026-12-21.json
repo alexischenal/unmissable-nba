@@ -3,6 +3,15 @@
   "date": "2026-12-21",
   "games": [
     {
+      "away": "CHI",
+      "home": "MIA",
+      "tipOff": "2026-12-22T00:30:00Z",
+      "note": 73,
+      "why": {
+        "big": 1
+      }
+    },
+    {
       "away": "PHI",
       "home": "CHA",
       "tipOff": "2026-12-22T00:00:00Z",
@@ -28,11 +37,6 @@
       "home": "BKN",
       "tipOff": "2026-12-22T00:30:00Z",
       "note": 2
-    },
-    {
-      "away": "CHI",
-      "home": "MIA",
-      "tipOff": "2026-12-22T00:30:00Z"
     },
     {
       "away": "MEM",
