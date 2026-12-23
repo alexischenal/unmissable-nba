@@ -12,15 +12,19 @@
       }
     },
     {
+      "away": "DAL",
+      "home": "GSW",
+      "tipOff": "2026-12-23T03:30:00Z",
+      "note": 63,
+      "why": {
+        "big": 1
+      }
+    },
+    {
       "away": "DET",
       "home": "OKC",
       "tipOff": "2026-12-23T01:00:00Z",
       "note": 60
-    },
-    {
-      "away": "DAL",
-      "home": "GSW",
-      "tipOff": "2026-12-23T03:30:00Z"
     }
   ]
 }
