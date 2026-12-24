@@ -3,6 +3,12 @@
   "date": "2026-12-23",
   "games": [
     {
+      "away": "POR",
+      "home": "BOS",
+      "tipOff": "2026-12-24T00:30:00Z",
+      "note": 75
+    },
+    {
       "away": "SAS",
       "home": "BKN",
       "tipOff": "2026-12-24T00:30:00Z",
@@ -43,11 +49,6 @@
       "home": "PHI",
       "tipOff": "2026-12-24T00:30:00Z",
       "note": 3
-    },
-    {
-      "away": "POR",
-      "home": "BOS",
-      "tipOff": "2026-12-24T00:30:00Z"
     },
     {
       "away": "MIN",
