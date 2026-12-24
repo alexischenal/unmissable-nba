@@ -3,6 +3,12 @@
   "date": "2026-12-23",
   "games": [
     {
+      "away": "CLE",
+      "home": "WAS",
+      "tipOff": "2026-12-24T00:00:00Z",
+      "note": 58
+    },
+    {
       "away": "DET",
       "home": "ATL",
       "tipOff": "2026-12-24T00:00:00Z",
@@ -11,11 +17,6 @@
     {
       "away": "CHA",
       "home": "ORL",
-      "tipOff": "2026-12-24T00:00:00Z"
-    },
-    {
-      "away": "CLE",
-      "home": "WAS",
       "tipOff": "2026-12-24T00:00:00Z"
     },
     {
