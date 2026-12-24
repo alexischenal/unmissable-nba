@@ -3,6 +3,12 @@
   "date": "2026-12-23",
   "games": [
     {
+      "away": "UTA",
+      "home": "NYK",
+      "tipOff": "2026-12-24T00:30:00Z",
+      "note": 61
+    },
+    {
       "away": "CLE",
       "home": "WAS",
       "tipOff": "2026-12-24T00:00:00Z",
@@ -39,11 +45,6 @@
     {
       "away": "SAS",
       "home": "BKN",
-      "tipOff": "2026-12-24T00:30:00Z"
-    },
-    {
-      "away": "UTA",
-      "home": "NYK",
       "tipOff": "2026-12-24T00:30:00Z"
     },
     {
