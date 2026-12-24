@@ -51,6 +51,12 @@
       "note": 11
     },
     {
+      "away": "IND",
+      "home": "PHX",
+      "tipOff": "2026-12-24T02:00:00Z",
+      "note": 11
+    },
+    {
       "away": "DET",
       "home": "ATL",
       "tipOff": "2026-12-24T00:00:00Z",
@@ -67,11 +73,6 @@
       "home": "PHI",
       "tipOff": "2026-12-24T00:30:00Z",
       "note": 3
-    },
-    {
-      "away": "IND",
-      "home": "PHX",
-      "tipOff": "2026-12-24T02:00:00Z"
     },
     {
       "away": "DAL",
