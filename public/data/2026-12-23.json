@@ -36,6 +36,12 @@
       "note": 60
     },
     {
+      "away": "GSW",
+      "home": "LAC",
+      "tipOff": "2026-12-24T03:30:00Z",
+      "note": 60
+    },
+    {
       "away": "MIN",
       "home": "MIL",
       "tipOff": "2026-12-24T01:00:00Z",
@@ -91,11 +97,6 @@
       "home": "PHI",
       "tipOff": "2026-12-24T00:30:00Z",
       "note": 3
-    },
-    {
-      "away": "GSW",
-      "home": "LAC",
-      "tipOff": "2026-12-24T03:30:00Z"
     }
   ]
 }
