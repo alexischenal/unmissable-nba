@@ -3,6 +3,15 @@
   "date": "2026-12-23",
   "games": [
     {
+      "away": "DAL",
+      "home": "SAC",
+      "tipOff": "2026-12-24T03:00:00Z",
+      "note": 81,
+      "why": {
+        "huge": 1
+      }
+    },
+    {
       "away": "POR",
       "home": "BOS",
       "tipOff": "2026-12-24T00:30:00Z",
@@ -82,11 +91,6 @@
       "home": "PHI",
       "tipOff": "2026-12-24T00:30:00Z",
       "note": 3
-    },
-    {
-      "away": "DAL",
-      "home": "SAC",
-      "tipOff": "2026-12-24T03:00:00Z"
     },
     {
       "away": "GSW",
