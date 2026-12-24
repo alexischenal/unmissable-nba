@@ -45,6 +45,15 @@
       "note": 58
     },
     {
+      "away": "DEN",
+      "home": "LAL",
+      "tipOff": "2026-12-24T03:00:00Z",
+      "note": 23,
+      "why": {
+        "huge": 1
+      }
+    },
+    {
       "away": "CHI",
       "home": "MIA",
       "tipOff": "2026-12-24T00:30:00Z",
@@ -77,11 +86,6 @@
     {
       "away": "DAL",
       "home": "SAC",
-      "tipOff": "2026-12-24T03:00:00Z"
-    },
-    {
-      "away": "DEN",
-      "home": "LAL",
       "tipOff": "2026-12-24T03:00:00Z"
     },
     {
