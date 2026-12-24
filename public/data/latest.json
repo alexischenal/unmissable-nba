@@ -27,6 +27,12 @@
       "note": 60
     },
     {
+      "away": "MIN",
+      "home": "MIL",
+      "tipOff": "2026-12-24T01:00:00Z",
+      "note": 59
+    },
+    {
       "away": "CLE",
       "home": "WAS",
       "tipOff": "2026-12-24T00:00:00Z",
@@ -51,20 +57,16 @@
       "note": 5
     },
     {
+      "away": "TOR",
+      "home": "MEM",
+      "tipOff": "2026-12-24T01:00:00Z",
+      "note": 5
+    },
+    {
       "away": "HOU",
       "home": "PHI",
       "tipOff": "2026-12-24T00:30:00Z",
       "note": 3
-    },
-    {
-      "away": "MIN",
-      "home": "MIL",
-      "tipOff": "2026-12-24T01:00:00Z"
-    },
-    {
-      "away": "TOR",
-      "home": "MEM",
-      "tipOff": "2026-12-24T01:00:00Z"
     },
     {
       "away": "IND",
