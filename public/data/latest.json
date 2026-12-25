@@ -14,7 +14,8 @@
     {
       "away": "MIA",
       "home": "BOS",
-      "tipOff": "2026-12-25T19:30:00Z"
+      "tipOff": "2026-12-25T19:30:00Z",
+      "note": 4
     },
     {
       "away": "PHI",
