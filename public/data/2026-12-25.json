@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "date": "2026-12-25",
+  "games": [
+    {
+      "away": "SAS",
+      "home": "NYK",
+      "tipOff": "2026-12-25T17:00:00Z"
+    },
+    {
+      "away": "MIA",
+      "home": "BOS",
+      "tipOff": "2026-12-25T19:30:00Z"
+    },
+    {
+      "away": "PHI",
+      "home": "LAL",
+      "tipOff": "2026-12-25T22:00:00Z"
+    },
+    {
+      "away": "OKC",
+      "home": "MIN",
+      "tipOff": "2026-12-26T01:00:00Z"
+    },
+    {
+      "away": "DEN",
+      "home": "GSW",
+      "tipOff": "2026-12-26T03:30:00Z"
+    }
+  ]
+}
