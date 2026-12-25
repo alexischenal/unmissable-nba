@@ -5,7 +5,11 @@
     {
       "away": "SAS",
       "home": "NYK",
-      "tipOff": "2026-12-25T17:00:00Z"
+      "tipOff": "2026-12-25T17:00:00Z",
+      "note": 69,
+      "why": {
+        "big": 1
+      }
     },
     {
       "away": "MIA",
