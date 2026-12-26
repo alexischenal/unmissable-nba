@@ -3,6 +3,15 @@
   "date": "2026-12-25",
   "games": [
     {
+      "away": "OKC",
+      "home": "MIN",
+      "tipOff": "2026-12-26T01:00:00Z",
+      "note": 72,
+      "why": {
+        "big": 1
+      }
+    },
+    {
       "away": "SAS",
       "home": "NYK",
       "tipOff": "2026-12-25T17:00:00Z",
@@ -22,11 +31,6 @@
       "home": "BOS",
       "tipOff": "2026-12-25T19:30:00Z",
       "note": 4
-    },
-    {
-      "away": "OKC",
-      "home": "MIN",
-      "tipOff": "2026-12-26T01:00:00Z"
     },
     {
       "away": "DEN",
