@@ -21,6 +21,15 @@
       }
     },
     {
+      "away": "DEN",
+      "home": "GSW",
+      "tipOff": "2026-12-26T03:30:00Z",
+      "note": 64,
+      "why": {
+        "big": 1
+      }
+    },
+    {
       "away": "PHI",
       "home": "LAL",
       "tipOff": "2026-12-25T22:00:00Z",
@@ -31,11 +40,6 @@
       "home": "BOS",
       "tipOff": "2026-12-25T19:30:00Z",
       "note": 4
-    },
-    {
-      "away": "DEN",
-      "home": "GSW",
-      "tipOff": "2026-12-26T03:30:00Z"
     }
   ]
 }
