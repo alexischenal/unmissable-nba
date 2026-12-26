@@ -3,15 +3,16 @@
   "date": "2026-12-26",
   "games": [
     {
+      "away": "CHA",
+      "home": "ATL",
+      "tipOff": "2026-12-26T20:30:00Z",
+      "note": 77
+    },
+    {
       "away": "POR",
       "home": "WAS",
       "tipOff": "2026-12-26T18:00:00Z",
       "note": 56
-    },
-    {
-      "away": "CHA",
-      "home": "ATL",
-      "tipOff": "2026-12-26T20:30:00Z"
     },
     {
       "away": "IND",
