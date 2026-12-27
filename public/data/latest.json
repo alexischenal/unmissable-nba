@@ -3,6 +3,15 @@
   "date": "2026-12-26",
   "games": [
     {
+      "away": "PHX",
+      "home": "DAL",
+      "tipOff": "2026-12-27T01:00:00Z",
+      "note": 89,
+      "why": {
+        "huge": 1
+      }
+    },
+    {
       "away": "CHA",
       "home": "ATL",
       "tipOff": "2026-12-26T20:30:00Z",
@@ -13,6 +22,12 @@
       "home": "BKN",
       "tipOff": "2026-12-26T23:00:00Z",
       "note": 72
+    },
+    {
+      "away": "DET",
+      "home": "CHI",
+      "tipOff": "2026-12-27T01:00:00Z",
+      "note": 69
     },
     {
       "away": "IND",
@@ -31,16 +46,6 @@
       "home": "WAS",
       "tipOff": "2026-12-26T18:00:00Z",
       "note": 56
-    },
-    {
-      "away": "DET",
-      "home": "CHI",
-      "tipOff": "2026-12-27T01:00:00Z"
-    },
-    {
-      "away": "PHX",
-      "home": "DAL",
-      "tipOff": "2026-12-27T01:00:00Z"
     },
     {
       "away": "MEM",
