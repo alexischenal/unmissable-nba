@@ -21,15 +21,16 @@
       "note": 61
     },
     {
+      "away": "TOR",
+      "home": "ORL",
+      "tipOff": "2026-12-27T00:00:00Z",
+      "note": 59
+    },
+    {
       "away": "POR",
       "home": "WAS",
       "tipOff": "2026-12-26T18:00:00Z",
       "note": 56
-    },
-    {
-      "away": "TOR",
-      "home": "ORL",
-      "tipOff": "2026-12-27T00:00:00Z"
     },
     {
       "away": "DET",
