@@ -5,7 +5,11 @@
     {
       "away": "OKC",
       "home": "HOU",
-      "tipOff": "2026-12-27T20:30:00Z"
+      "tipOff": "2026-12-27T20:30:00Z",
+      "note": 15,
+      "why": {
+        "big": 1
+      }
     },
     {
       "away": "BKN",
