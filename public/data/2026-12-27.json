@@ -3,6 +3,15 @@
   "date": "2026-12-27",
   "games": [
     {
+      "away": "UTA",
+      "home": "SAC",
+      "tipOff": "2026-12-27T23:00:00Z",
+      "note": 85,
+      "why": {
+        "big": 1
+      }
+    },
+    {
       "away": "OKC",
       "home": "HOU",
       "tipOff": "2026-12-27T20:30:00Z",
@@ -31,11 +40,6 @@
     {
       "away": "CHA",
       "home": "MIA",
-      "tipOff": "2026-12-27T23:00:00Z"
-    },
-    {
-      "away": "UTA",
-      "home": "SAC",
       "tipOff": "2026-12-27T23:00:00Z"
     },
     {
