@@ -12,6 +12,18 @@
       }
     },
     {
+      "away": "BKN",
+      "home": "NYK",
+      "tipOff": "2026-12-27T23:00:00Z",
+      "note": 59
+    },
+    {
+      "away": "CHA",
+      "home": "MIA",
+      "tipOff": "2026-12-27T23:00:00Z",
+      "note": 23
+    },
+    {
       "away": "OKC",
       "home": "HOU",
       "tipOff": "2026-12-27T20:30:00Z",
@@ -31,16 +43,6 @@
       "home": "ORL",
       "tipOff": "2026-12-27T23:00:00Z",
       "note": 4
-    },
-    {
-      "away": "BKN",
-      "home": "NYK",
-      "tipOff": "2026-12-27T23:00:00Z"
-    },
-    {
-      "away": "CHA",
-      "home": "MIA",
-      "tipOff": "2026-12-27T23:00:00Z"
     },
     {
       "away": "ATL",
