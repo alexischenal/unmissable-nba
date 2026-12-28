@@ -53,7 +53,8 @@
     {
       "away": "POR",
       "home": "DET",
-      "tipOff": "2026-12-28T00:00:00Z"
+      "tipOff": "2026-12-28T00:00:00Z",
+      "note": 2
     },
     {
       "away": "IND",
