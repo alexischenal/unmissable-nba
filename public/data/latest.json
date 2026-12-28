@@ -12,6 +12,12 @@
       }
     },
     {
+      "away": "MIN",
+      "home": "GSW",
+      "tipOff": "2026-12-28T01:30:00Z",
+      "note": 70
+    },
+    {
       "away": "BKN",
       "home": "NYK",
       "tipOff": "2026-12-27T23:00:00Z",
@@ -61,11 +67,6 @@
       "home": "DET",
       "tipOff": "2026-12-28T00:00:00Z",
       "note": 2
-    },
-    {
-      "away": "MIN",
-      "home": "GSW",
-      "tipOff": "2026-12-28T01:30:00Z"
     },
     {
       "away": "MEM",
