@@ -3,15 +3,16 @@
   "date": "2026-12-28",
   "games": [
     {
+      "away": "CLE",
+      "home": "BOS",
+      "tipOff": "2026-12-29T01:00:00Z",
+      "note": 62
+    },
+    {
       "away": "NOP",
       "home": "TOR",
       "tipOff": "2026-12-29T00:30:00Z",
       "note": 5
-    },
-    {
-      "away": "CLE",
-      "home": "BOS",
-      "tipOff": "2026-12-29T01:00:00Z"
     },
     {
       "away": "GSW",
