@@ -45,6 +45,15 @@
       }
     },
     {
+      "away": "HOU",
+      "home": "LAL",
+      "tipOff": "2026-12-30T03:30:00Z",
+      "note": 13,
+      "why": {
+        "big": 1
+      }
+    },
+    {
       "away": "SAS",
       "home": "MEM",
       "tipOff": "2026-12-30T01:00:00Z",
@@ -61,11 +70,6 @@
       "home": "CHA",
       "tipOff": "2026-12-30T00:00:00Z",
       "note": 0
-    },
-    {
-      "away": "HOU",
-      "home": "LAL",
-      "tipOff": "2026-12-30T03:30:00Z"
     }
   ]
 }
