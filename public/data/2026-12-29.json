@@ -51,15 +51,16 @@
       "note": 3
     },
     {
+      "away": "PHI",
+      "home": "SAC",
+      "tipOff": "2026-12-30T03:00:00Z",
+      "note": 2
+    },
+    {
       "away": "ORL",
       "home": "CHA",
       "tipOff": "2026-12-30T00:00:00Z",
       "note": 0
-    },
-    {
-      "away": "PHI",
-      "home": "SAC",
-      "tipOff": "2026-12-30T03:00:00Z"
     },
     {
       "away": "HOU",
