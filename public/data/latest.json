@@ -3,20 +3,25 @@
   "date": "2026-12-29",
   "games": [
     {
-      "away": "ORL",
-      "home": "CHA",
-      "tipOff": "2026-12-30T00:00:00Z",
-      "note": 0
-    },
-    {
       "away": "CHI",
       "home": "ATL",
-      "tipOff": "2026-12-30T00:00:00Z"
+      "tipOff": "2026-12-30T00:00:00Z",
+      "note": 77,
+      "why": {
+        "big": 1
+      }
     },
     {
       "away": "LAC",
       "home": "IND",
-      "tipOff": "2026-12-30T00:00:00Z"
+      "tipOff": "2026-12-30T00:00:00Z",
+      "note": 76
+    },
+    {
+      "away": "ORL",
+      "home": "CHA",
+      "tipOff": "2026-12-30T00:00:00Z",
+      "note": 0
     },
     {
       "away": "MIA",
