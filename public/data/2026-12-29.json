@@ -27,6 +27,15 @@
       }
     },
     {
+      "away": "BKN",
+      "home": "POR",
+      "tipOff": "2026-12-30T03:00:00Z",
+      "note": 70,
+      "why": {
+        "big": 1
+      }
+    },
+    {
       "away": "MIL",
       "home": "OKC",
       "tipOff": "2026-12-30T01:00:00Z",
@@ -46,11 +55,6 @@
       "home": "CHA",
       "tipOff": "2026-12-30T00:00:00Z",
       "note": 0
-    },
-    {
-      "away": "BKN",
-      "home": "POR",
-      "tipOff": "2026-12-30T03:00:00Z"
     },
     {
       "away": "PHI",
