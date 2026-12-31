@@ -11,7 +11,8 @@
     {
       "away": "WAS",
       "home": "TOR",
-      "tipOff": "2026-12-31T00:30:00Z"
+      "tipOff": "2026-12-31T00:30:00Z",
+      "note": 4
     },
     {
       "away": "BOS",
