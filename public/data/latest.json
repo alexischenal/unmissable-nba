@@ -5,7 +5,8 @@
     {
       "away": "NOP",
       "home": "DET",
-      "tipOff": "2026-12-31T00:00:00Z"
+      "tipOff": "2026-12-31T00:00:00Z",
+      "note": 6
     },
     {
       "away": "WAS",
