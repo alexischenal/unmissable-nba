@@ -12,6 +12,15 @@
       }
     },
     {
+      "away": "NYK",
+      "home": "UTA",
+      "tipOff": "2026-12-31T02:00:00Z",
+      "note": 70,
+      "why": {
+        "big": 1
+      }
+    },
+    {
       "away": "BOS",
       "home": "CHI",
       "tipOff": "2026-12-31T01:00:00Z",
@@ -28,11 +37,6 @@
       "home": "TOR",
       "tipOff": "2026-12-31T00:30:00Z",
       "note": 4
-    },
-    {
-      "away": "NYK",
-      "home": "UTA",
-      "tipOff": "2026-12-31T02:00:00Z"
     },
     {
       "away": "HOU",
