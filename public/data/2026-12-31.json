@@ -9,6 +9,12 @@
       "note": 64
     },
     {
+      "away": "DEN",
+      "home": "MIN",
+      "tipOff": "2026-12-31T21:00:00Z",
+      "note": 62
+    },
+    {
       "away": "MIL",
       "home": "ATL",
       "tipOff": "2026-12-31T20:00:00Z",
@@ -31,11 +37,6 @@
       "home": "IND",
       "tipOff": "2026-12-31T20:00:00Z",
       "note": 5
-    },
-    {
-      "away": "DEN",
-      "home": "MIN",
-      "tipOff": "2026-12-31T21:00:00Z"
     },
     {
       "away": "BKN",
