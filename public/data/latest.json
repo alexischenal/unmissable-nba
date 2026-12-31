@@ -20,12 +20,17 @@
     {
       "away": "LAC",
       "home": "CLE",
-      "tipOff": "2026-12-31T20:00:00Z"
+      "tipOff": "2026-12-31T20:00:00Z",
+      "note": 17,
+      "why": {
+        "big": 1
+      }
     },
     {
       "away": "ORL",
       "home": "IND",
-      "tipOff": "2026-12-31T20:00:00Z"
+      "tipOff": "2026-12-31T20:00:00Z",
+      "note": 5
     },
     {
       "away": "DEN",
