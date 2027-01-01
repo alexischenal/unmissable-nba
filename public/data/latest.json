@@ -33,15 +33,16 @@
       }
     },
     {
+      "away": "BKN",
+      "home": "SAC",
+      "tipOff": "2026-12-31T23:00:00Z",
+      "note": 10
+    },
+    {
       "away": "ORL",
       "home": "IND",
       "tipOff": "2026-12-31T20:00:00Z",
       "note": 5
-    },
-    {
-      "away": "BKN",
-      "home": "SAC",
-      "tipOff": "2026-12-31T23:00:00Z"
     },
     {
       "away": "LAL",
