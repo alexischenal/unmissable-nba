@@ -1,36 +1,56 @@
 {
   "version": 2,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "games": [
     {
-      "away": "SAS",
-      "home": "WAS",
-      "tipOff": "2027-01-01T22:00:00Z"
+      "away": "CLE",
+      "home": "CHA",
+      "tipOff": "2027-01-02T18:00:00Z"
     },
     {
-      "away": "LAC",
-      "home": "TOR",
-      "tipOff": "2027-01-02T00:30:00Z"
+      "away": "NYK",
+      "home": "DEN",
+      "tipOff": "2027-01-02T22:00:00Z"
     },
     {
-      "away": "ORL",
-      "home": "DET",
-      "tipOff": "2027-01-02T00:30:00Z"
+      "away": "MIA",
+      "home": "NOP",
+      "tipOff": "2027-01-03T00:00:00Z"
     },
     {
-      "away": "PHI",
-      "home": "MIL",
-      "tipOff": "2027-01-02T01:00:00Z"
+      "away": "MIN",
+      "home": "IND",
+      "tipOff": "2027-01-03T00:00:00Z"
     },
     {
       "away": "DAL",
-      "home": "HOU",
-      "tipOff": "2027-01-02T01:30:00Z"
+      "home": "ATL",
+      "tipOff": "2027-01-03T00:30:00Z"
+    },
+    {
+      "away": "LAL",
+      "home": "CHI",
+      "tipOff": "2027-01-03T01:00:00Z"
+    },
+    {
+      "away": "UTA",
+      "home": "OKC",
+      "tipOff": "2027-01-03T01:00:00Z"
+    },
+    {
+      "away": "BKN",
+      "home": "GSW",
+      "tipOff": "2027-01-03T01:30:00Z"
+    },
+    {
+      "away": "SAC",
+      "home": "PHX",
+      "tipOff": "2027-01-03T02:00:00Z"
     },
     {
       "away": "BOS",
-      "home": "UTA",
-      "tipOff": "2027-01-02T02:30:00Z"
+      "home": "POR",
+      "tipOff": "2027-01-03T03:00:00Z"
     }
   ]
 }
