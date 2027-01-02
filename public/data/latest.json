@@ -9,6 +9,12 @@
       "note": 65
     },
     {
+      "away": "BOS",
+      "home": "UTA",
+      "tipOff": "2027-01-02T02:30:00Z",
+      "note": 9
+    },
+    {
       "away": "LAC",
       "home": "TOR",
       "tipOff": "2027-01-02T00:30:00Z",
@@ -34,11 +40,6 @@
       "home": "HOU",
       "tipOff": "2027-01-02T01:30:00Z",
       "note": 3
-    },
-    {
-      "away": "BOS",
-      "home": "UTA",
-      "tipOff": "2027-01-02T02:30:00Z"
     }
   ]
 }
