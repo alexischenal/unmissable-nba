@@ -3,6 +3,12 @@
   "date": "2027-01-01",
   "games": [
     {
+      "away": "PHI",
+      "home": "MIL",
+      "tipOff": "2027-01-02T01:00:00Z",
+      "note": 65
+    },
+    {
       "away": "LAC",
       "home": "TOR",
       "tipOff": "2027-01-02T00:30:00Z",
@@ -22,11 +28,6 @@
       "home": "DET",
       "tipOff": "2027-01-02T00:30:00Z",
       "note": 5
-    },
-    {
-      "away": "PHI",
-      "home": "MIL",
-      "tipOff": "2027-01-02T01:00:00Z"
     },
     {
       "away": "DAL",
