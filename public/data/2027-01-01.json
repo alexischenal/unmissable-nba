@@ -20,7 +20,8 @@
     {
       "away": "ORL",
       "home": "DET",
-      "tipOff": "2027-01-02T00:30:00Z"
+      "tipOff": "2027-01-02T00:30:00Z",
+      "note": 5
     },
     {
       "away": "PHI",
