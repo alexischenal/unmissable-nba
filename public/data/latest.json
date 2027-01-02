@@ -32,7 +32,8 @@
     {
       "away": "DAL",
       "home": "HOU",
-      "tipOff": "2027-01-02T01:30:00Z"
+      "tipOff": "2027-01-02T01:30:00Z",
+      "note": 3
     },
     {
       "away": "BOS",
